@@ -1,0 +1,41 @@
+[
+  {
+    "id": "neg_ex_001",
+    "content": "Attempting to call API without checking prerequisite service availability.",
+    "domaine": "reseau",
+    "severity": 0.85,
+    "improvement_score": 1.8,
+    "solution": "Always run health check before API calls. Use retry with exponential backoff.",
+    "correction_count": 9,
+    "created": "2026-05-01T08:00:00",
+    "last_correction": "2026-05-28T14:30:00",
+    "type": "correction",
+    "tags": ["api", "prerequisite", "error-pattern"]
+  },
+  {
+    "id": "neg_ex_002",
+    "content": "Forgetting to backup before modifying critical configuration files.",
+    "domaine": "securite",
+    "severity": 0.40,
+    "improvement_score": 5.2,
+    "solution": "Always backup first: `cp source backup/` before editing. This pattern is now institutionalized in the workflow.",
+    "correction_count": 26,
+    "created": "2026-04-15T10:00:00",
+    "last_correction": "2026-05-30T09:15:00",
+    "type": "lesson",
+    "tags": ["backup", "safety", "workflow"]
+  },
+  {
+    "id": "neg_ex_003",
+    "content": "Routing a complex code review to a small 8B model instead of a larger reasoning model.",
+    "domaine": "routing",
+    "severity": 0.70,
+    "improvement_score": 2.4,
+    "solution": "Use DualBrain router: simple tasks → fast model, complex tasks → reasoning model. Check task complexity before routing.",
+    "correction_count": 12,
+    "created": "2026-05-10T16:00:00",
+    "last_correction": "2026-05-29T11:45:00",
+    "type": "correction",
+    "tags": ["routing", "model-selection", "dual-brain"]
+  }
+]

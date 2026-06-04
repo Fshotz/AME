@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ex_atom_001",
+    "state": "active",
+    "type": "pattern",
+    "content": "System detected recurring user preference for concise responses. Session logs confirm 10+ instances.",
+    "tags": ["user-preference", "communication-style", "conciseness"],
+    "source": "session:2026-05-22",
+    "importance": 6,
+    "created": "2026-05-22T10:30:00",
+    "last_accessed": "2026-05-30T15:22:00",
+    "checksum": "a1b2c3d4e5f6a7b8"
+  },
+  {
+    "id": "ex_atom_002",
+    "state": "active",
+    "type": "lesson",
+    "content": "When processing large codebases, always start with architecture overview before diving into individual files. Reduces context thrashing by 40%.",
+    "tags": ["workflow", "code-review", "methodology"],
+    "source": "negative_bridge:neg_atom_015",
+    "importance": 8,
+    "created": "2026-05-19T08:00:00",
+    "last_accessed": "2026-05-30T14:10:00",
+    "checksum": "b2c3d4e5f6a7b8c9"
+  },
+  {
+    "id": "ex_atom_003",
+    "state": "active",
+    "type": "skill",
+    "content": "Ollama configuration for optimal 8B model performance.",
+    "tags": ["skill", "ollama", "inference", "optimization"],
+    "source": "manual",
+    "importance": 7,
+    "created": "2026-05-15T09:30:00",
+    "last_accessed": "2026-05-29T20:15:00",
+    "checksum": "c3d4e5f6a7b8c9d0"
+  },
+  {
+    "id": "ex_atom_004",
+    "state": "stale",
+    "type": "fact",
+    "content": "Early testing showed approach A was 2x slower than approach B.",
+    "tags": ["benchmark", "deprecated", "temporal"],
+    "source": "session:2026-04-05",
+    "importance": 3,
+    "created": "2026-04-05T14:00:00",
+    "last_accessed": "2026-04-20T11:30:00",
+    "checksum": "d4e5f6a7b8c9d0e1"
+  },
+  {
+    "id": "ex_atom_005",
+    "state": "draft",
+    "type": "observation",
+    "content": "New compression strategy shows 1.8x improvement over previous.",
+    "tags": ["compression", "experiment", "pending"],
+    "source": "session:2026-05-30",
+    "importance": 4,
+    "created": "2026-05-30T16:45:00",
+    "last_accessed": "2026-05-30T16:45:00",
+    "checksum": "e5f6a7b8c9d0e1f2"
+  }
+]
